@@ -1,0 +1,212 @@
+Movie,Year,Genre,Language,Rating
+Parasite,2019,Thriller,Korean,8.6
+Baahubali: The Beginning,2015,Action,Tamil,8.0
+Baahubali: The Conclusion,2017,Action,Tamil,8.2
+KGF Chapter 1,2018,Action,Kannada,8.3
+KGF Chapter 2,2022,Action,Kannada,8.4
+Jawan,2023,Action,Hindi,7.4
+Pathaan,2023,Action,Hindi,6.9
+RRR,2022,Action,Telugu,8.0
+Leo,2023,Action,Tamil,7.7
+Vikram,2022,Action,Tamil,8.3
+Master,2021,Action,Tamil,7.9
+Ponniyin Selvan: Part I,2022,Drama,Tamil,7.7
+Ponniyin Selvan: Part II,2023,Drama,Tamil,7.6
+Asuran,2019,Drama,Tamil,8.5
+Jai Bhim,2021,Drama,Tamil,8.9
+Soorarai Pottru,2020,Drama,Tamil,8.7
+Super Deluxe,2019,Drama,Tamil,8.4
+96,2018,Romance,Tamil,8.6
+Mersal,2017,Thriller,Tamil,7.8
+Kabali,2016,Action,Tamil,6.8
+Enthiran,2010,Sci-Fi,Tamil,7.1
+2.0,2018,Sci-Fi,Tamil,6.9
+Indian,1996,Action,Tamil,8.1
+Anbe Sivam,2003,Drama,Tamil,8.9
+Vaaranam Aayiram,2008,Romance,Tamil,8.2
+Thuppakki,2012,Action,Tamil,8.0
+Kaththi,2014,Action,Tamil,8.1
+Ghajini,2005,Thriller,Tamil,7.9
+Alaipayuthey,2000,Romance,Tamil,8.3
+Minnale,2001,Romance,Tamil,7.6
+Dilwale Dulhania Le Jayenge,1995,Romance,Hindi,8.0
+3 Idiots,2009,Comedy,Hindi,8.4
+Lagaan,2001,Sports,Hindi,8.1
+Dangal,2016,Sports,Hindi,8.4
+PK,2014,Comedy,Hindi,8.2
+Chak De! India,2007,Sports,Hindi,8.2
+Gully Boy,2019,Drama,Hindi,7.9
+Zindagi Na Milegi Dobara,2011,Drama,Hindi,8.2
+Swades,2004,Drama,Hindi,8.2
+Barfi!,2012,Romance,Hindi,8.1
+Taare Zameen Par,2007,Drama,Hindi,8.3
+Kantara,2022,Thriller,Kannada,8.3
+Lucia,2013,Sci-Fi,Kannada,8.4
+Ugramm,2014,Action,Kannada,8.3
+Drishyam,2013,Thriller,Malayalam,8.3
+Drishyam 2,2021,Thriller,Malayalam,8.4
+Premam,2015,Romance,Malayalam,8.3
+Kumbalangi Nights,2019,Drama,Malayalam,8.6
+Bangalore Days,2014,Drama,Malayalam,8.3
+Eega,2012,Fantasy,Telugu,7.7
+Arjun Reddy,2017,Romance,Telugu,8.0
+Pushpa: The Rise,2021,Action,Telugu,7.6
+Magadheera,2009,Action,Telugu,8.0
+Pokiri,2006,Action,Telugu,7.9
+Avatar,2009,Sci-Fi,English,7.8
+Avatar: The Way of Water,2022,Sci-Fi,English,7.6
+Titanic,1997,Romance,English,7.9
+The Dark Knight,2008,Action,English,9.0
+The Batman,2022,Action,English,7.8
+The Shawshank Redemption,1994,Drama,English,9.3
+The Godfather,1972,Crime,English,9.2
+The Godfather Part II,1974,Crime,English,9.0
+The Lord of the Rings: Fellowship of the Ring,2001,Fantasy,English,8.8
+The Lord of the Rings: Return of the King,2003,Fantasy,English,9.0
+The Lord of the Rings: Two Towers,2002,Fantasy,English,8.7
+Inception,2010,Sci-Fi,English,8.8
+Interstellar,2014,Sci-Fi,English,8.6
+Oppenheimer,2023,Biography,English,8.4
+Barbie,2023,Comedy,English,7.0
+Joker,2019,Thriller,English,8.4
+The Irishman,2019,Crime,English,7.8
+Pulp Fiction,1994,Crime,English,8.9
+Fight Club,1999,Drama,English,8.8
+Forrest Gump,1994,Drama,English,8.8
+The Matrix,1999,Sci-Fi,English,8.7
+The Matrix Resurrections,2021,Sci-Fi,English,5.7
+Gladiator,2000,Action,English,8.5
+Braveheart,1995,Drama,English,8.3
+Goodfellas,1990,Crime,English,8.7
+Se7en,1995,Thriller,English,8.6
+Saving Private Ryan,1998,War,English,8.6
+Schindler’s List,1993,Biography,English,9.0
+The Silence of the Lambs,1991,Thriller,English,8.6
+Inglourious Basterds,2009,War,English,8.3
+Django Unchained,2012,Western,English,8.4
+The Wolf of Wall Street,2013,Biography,English,8.2
+La La Land,2016,Romance,English,8.0
+Whiplash,2014,Drama,English,8.5
+Black Swan,2010,Drama,English,8.0
+The Social Network,2010,Biography,English,7.7
+Parasite,2019,Thriller,Korean,8.6
+Oldboy,2003,Thriller,Korean,8.4
+Train to Busan,2016,Horror,Korean,7.6
+The Wailing,2016,Horror,Korean,7.5
+Decision to Leave,2022,Romance,Korean,7.3
+Minari,2020,Drama,Korean,7.6
+Burning,2018,Drama,Korean,7.5
+Memories of Murder,2003,Crime,Korean,8.1
+Snowpiercer,2013,Sci-Fi,Korean/English,7.1
+Okja,2017,Drama,Korean/English,7.3
+Spirited Away,2001,Animation,Japanese,8.6
+Your Name,2016,Animation,Japanese,8.4
+Suzume,2022,Animation,Japanese,7.7
+Rashomon,1950,Drama,Japanese,8.2
+Seven Samurai,1954,Action,Japanese,8.6
+Ikiru,1952,Drama,Japanese,8.3
+Shoplifters,2018,Drama,Japanese,8.0
+Drive My Car,2021,Drama,Japanese,7.6
+Weathering with You,2019,Animation,Japanese,7.5
+Princess Mononoke,1997,Animation,Japanese,8.4
+Kaithi,2019,Action,Tamil,8.5
+Vada Chennai,2018,Drama,Tamil,8.5
+Pariyerum Perumal,2018,Drama,Tamil,8.8
+Thani Oruvan,2015,Thriller,Tamil,8.4
+Vivegam,2017,Action,Tamil,6.2
+Dasavathaaram,2008,Sci-Fi,Tamil,7.2
+Sivaji,2007,Action,Tamil,7.5
+Maanaadu,2021,Sci-Fi,Tamil,8.4
+Don,2022,Comedy,Tamil,7.8
+Velaiyilla Pattathari,2014,Drama,Tamil,7.8
+Kannathil Muthamittal,2002,Drama,Tamil,8.5
+Mouna Ragam,1986,Romance,Tamil,8.6
+Roja,1992,Romance,Tamil,8.2
+Bombay,1995,Romance,Tamil,8.1
+Nayakan,1987,Crime,Tamil,8.7
+Pithamagan,2003,Drama,Tamil,8.4
+Sethu,1999,Drama,Tamil,8.1
+Jeans,1998,Romance,Tamil,7.3
+Padayappa,1999,Drama,Tamil,7.9
+Dasara,2023,Action,Telugu,7.6
+Jersey,2019,Sports,Telugu,8.5
+Mahanati,2018,Biography,Telugu,8.5
+Fidaa,2017,Romance,Telugu,7.4
+Ala Vaikunthapurramuloo,2020,Romance,Telugu,7.3
+Srimanthudu,2015,Drama,Telugu,7.5
+Athadu,2005,Action,Telugu,8.2
+Manam,2014,Drama,Telugu,8.0
+Janatha Garage,2016,Action,Telugu,7.3
+Temper,2015,Action,Telugu,7.5
+Okkadu,2003,Action,Telugu,8.0
+Nuvvu Naaku Nachav,2001,Comedy,Telugu,8.6
+Arya,2004,Romance,Telugu,7.8
+Vedam,2010,Drama,Telugu,8.2
+Happy Days,2007,Romance,Telugu,8.1
+Kirik Party,2016,Romance,Kannada,8.2
+Rangitaranga,2015,Thriller,Kannada,8.3
+Bell Bottom,2019,Comedy,Kannada,8.4
+Ulidavaru Kandanthe,2014,Crime,Kannada,8.4
+Simple Agi Ondh Love Story,2013,Romance,Kannada,7.9
+Dia,2020,Romance,Kannada,8.1
+Godhi Banna Sadharana Mykattu,2016,Drama,Kannada,8.2
+Tagaru,2018,Action,Kannada,8.0
+Lucifer,2019,Action,Malayalam,7.5
+Uyare,2019,Drama,Malayalam,8.0
+Take Off,2017,Drama,Malayalam,8.2
+Charlie,2015,Romance,Malayalam,8.0
+Ustad Hotel,2012,Drama,Malayalam,8.3
+Mumbai Police,2013,Thriller,Malayalam,7.9
+Traffic,2011,Thriller,Malayalam,8.1
+Bhramam,2021,Thriller,Malayalam,7.3
+Maheshinte Prathikaaram,2016,Comedy,Malayalam,8.3
+Joji,2021,Crime,Malayalam,7.9
+Thondimuthalum Driksakshiyum,2017,Drama,Malayalam,8.2
+Minnal Murali,2021,Fantasy,Malayalam,7.9
+Jodhaa Akbar,2008,Romance,Hindi,7.6
+My Name is Khan,2010,Drama,Hindi,8.0
+Kabir Singh,2019,Romance,Hindi,7.1
+Kal Ho Naa Ho,2003,Romance,Hindi,7.9
+Koi... Mil Gaya,2003,Sci-Fi,Hindi,7.1
+Krrish,2006,Sci-Fi,Hindi,7.4
+Shershaah,2021,Biography,Hindi,8.4
+Raazi,2018,Thriller,Hindi,7.7
+Andhadhun,2018,Thriller,Hindi,8.2
+Article 15,2019,Drama,Hindi,8.2
+Drishyam,2015,Thriller,Hindi,8.2
+Bajrangi Bhaijaan,2015,Drama,Hindi,8.0
+Haider,2014,Drama,Hindi,8.1
+Rockstar,2011,Drama,Hindi,7.7
+Om Shanti Om,2007,Romance,Hindi,6.7
+Munna Bhai M.B.B.S.,2003,Comedy,Hindi,8.1
+Hera Pheri,2000,Comedy,Hindi,8.2
+Koi Mere Dil Se Pooche,2002,Romance,Hindi,6.2
+Kabhi Khushi Kabhie Gham,2001,Drama,Hindi,7.4
+The Revenant,2015,Adventure,English,8.0
+Birdman,2014,Drama,English,7.7
+The Grand Budapest Hotel,2014,Comedy,English,8.1
+Gone Girl,2014,Thriller,English,8.1
+The Prestige,2006,Drama,English,8.5
+Memento,2000,Thriller,English,8.4
+The Departed,2006,Crime,English,8.5
+Shutter Island,2010,Thriller,English,8.2
+The Pianist,2002,Biography,English,8.5
+Requiem for a Dream,2000,Drama,English,8.3
+American Beauty,1999,Drama,English,8.3
+A Beautiful Mind,2001,Biography,English,8.2
+The Truman Show,1998,Drama,English,8.2
+Eternal Sunshine of the Spotless Mind,2004,Romance,English,8.3
+No Country for Old Men,2007,Crime,English,8.2
+There Will Be Blood,2007,Drama,English,8.2
+Slumdog Millionaire,2008,Drama,English/Hindi,8.0
+Life of Pi,2012,Adventure,English,7.9
+The Curious Case of Benjamin Button,2008,Fantasy,English,7.8
+The Big Short,2015,Biography,English,7.8
+Mad Max: Fury Road,2015,Action,English,8.1
+Inside Out,2015,Animation,English,8.1
+Coco,2017,Animation,English,8.4
+Soul,2020,Animation,English,8.0
+The Incredibles,2004,Animation,English,8.0
+Finding Nemo,2003,Animation,English,8.2
+Toy Story 3,2010,Animation,English,8.3
+Up,2009,Animation,English,8.2

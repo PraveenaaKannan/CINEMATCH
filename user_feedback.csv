@@ -1,0 +1,29 @@
+user_id,movie,action,timestamp,rating
+user_1,Thondimuthalum Driksakshiyum,watchlist,2025-11-21 15:22:09.080055,
+user_1,Kannathil Muthamittal,watchlist,2025-11-21 15:25:48.469780,
+u_102,Padayappa,watchlist,2025-11-22 09:23:46.224086,
+u_102,Padayappa,like,2025-11-26 09:36:40.819343,
+u_102,Padayappa,skip,2025-11-26 09:36:43.174809,
+user_1,The Godfather,watchlist,2025-11-26 12:15:56.845286,
+u_102,Jai Bhim,rating,2025-11-26 12:44:54.652830,5.0
+u_102,Anbe Sivam,rating,2025-11-26 12:44:54.703887,5.0
+u_102,Pariyerum Perumal,rating,2025-11-26 12:44:54.727145,3.0
+u_102,Soorarai Pottru,rating,2025-11-26 12:44:54.824140,3.0
+u_102,Asuran,rating,2025-11-26 12:44:54.907089,4.0
+u_102,Vada Chennai,rating,2025-11-26 12:44:54.960230,4.0
+u_102,Kannathil Muthamittal,rating,2025-11-26 12:44:54.977608,5.0
+u_102,Super Deluxe,rating,2025-11-26 12:44:54.998999,3.0
+u_102,Pithamagan,rating,2025-11-26 12:44:55.022893,4.0
+u_102,Sethu,rating,2025-11-26 12:44:55.044221,5.0
+u_102,Velaiyilla Pattathari,watchlist,2025-12-09 20:01:29.803143,
+user_5430,Jai Bhim,rating,2025-12-09 20:46:10.034976,4.0
+user_5430,Anbe Sivam,rating,2025-12-09 20:46:10.100861,4.0
+user_5430,Pariyerum Perumal,rating,2025-12-09 20:46:10.124365,5.0
+user_5430,Soorarai Pottru,rating,2025-12-09 20:46:10.151758,4.0
+user_5430,Kumbalangi Nights,rating,2025-12-09 20:46:10.173934,4.0
+user_5430,96,rating,2025-12-09 20:46:10.197385,4.0
+user_5430,Mouna Ragam,rating,2025-12-09 20:46:10.219072,4.0
+user_5430,Vada Chennai,rating,2025-12-09 20:46:10.244608,5.0
+user_5430,Andhadhun,like,2025-12-09 20:47:34.130922,
+user_1,Django Unchained,like,2025-12-09 21:52:46,
+user_1,Kannathil Muthamittal,like,2025-12-09 21:52:59,
